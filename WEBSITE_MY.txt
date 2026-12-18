@@ -1,0 +1,12 @@
+Website တင်နည်း
+===============
+1. master_job_complete_source.zip ကို Extract လုပ်ပါ။
+2. website folder ကိုဖွင့်ပါ။
+3. website folder အတွင်းရှိ index.html, app.js, style.css, manifest.webmanifest, sw.js တို့ကို တစ်နေရာတည်းမှာတွေ့ရပါမယ်။
+4. https://app.netlify.com/drop ကိုဖွင့်ပြီး website folder ကိုတင်ပါ။
+
+Web AI
+- WebLLM ကို WebGPU ရှိသော browser တွင်သာ လုပ်ဆောင်နိုင်နိုင်ပါတယ်။
+- ပထမဆုံး AI စတင်ချိန် Model ကို download လုပ်ရပါမယ်။
+- Download ပြီး browser cache မဖျက်ထားပါက နောက်ပိုင်း offline အသုံးပြုနိုင်မှုသည် browser ၏ cache/storage ပေါ်မူတည်ပါတယ်။
+- WebGPU မရှိလျှင် AI inference မလုပ်နိုင်ပါ။ UI နှင့် TTS အချို့သာ အလုပ်လုပ်ပါမယ်။

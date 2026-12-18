@@ -1,0 +1,9 @@
+{
+  "name": "Master job",
+  "short_name": "Master job",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#172554",
+  "icons": []
+}

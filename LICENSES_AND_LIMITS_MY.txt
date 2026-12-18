@@ -1,0 +1,8 @@
+လိုင်စင်နှင့် ကန့်သတ်ချက်
+========================
+- llama.cpp သည် MIT License ဖြင့် ထုတ်ဝေထားသည်။ Build အချိန် source ကို upstream GitHub မှ ရယူသည်။
+- WebLLM သည် MLC-AI ၏ open-source project ဖြစ်သည်။ Dependency license နှင့် model license ကို မိမိအသုံးမပြုမီ စစ်ဆေးပါ။
+- Qwen2.5-0.5B model သည် သီးခြား model license အောက်တွင်ရှိသည်။ Model license ကို Hugging Face ရှိ model card တွင် စစ်ဆေးပါ။
+- Model များကို ဒီ ZIP ထဲမထည့်ထားပါ။ Download အရွယ်အစားနှင့် စွမ်းဆောင်ရည်သည် ပြောင်းလဲနိုင်သည်။
+- TTS voice များသည် Android/Browsers တွင် install လုပ်ထားသည့် voice များဖြစ်သည်။ အမျိုးသား/အမျိုးသမီး Burmese voice နှစ်မျိုး အားလုံးတွင် ရှိမည်ဟု မအာမခံပါ။
+- Online AI provider/API ချိတ်ဆက်မှု မပါဝင်ပါ။ အသုံးပြုသူထံမှ API key မလိုသည့် အခမဲ့ Online AI ကို အမြဲတမ်းပေးနိုင်မည့် အာမခံချက် မရှိပါ။

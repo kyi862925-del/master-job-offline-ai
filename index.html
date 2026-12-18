@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172554"><meta name="description" content="Master job — AI Assistant နှင့် မြန်မာ Text to Speech">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>Master job</title>
+</head>
+<body>
+<header><div class="brand">Master <span>job</span></div><span class="pill" id="status">အသင့်</span></header>
+<main>
+<section class="hero"><h1>သင့်ရဲ့ ကိုယ်ပိုင် AI Assistant</h1><p>WebGPU ရှိသော Browser တွင် AI Model ကို ကိုယ့်စက်ပေါ်မှာ Run လုပ်ပါ။</p></section>
+<section class="panel">
+<div class="toolbar"><button id="load">AI စတင်ရန် / Model Download</button><button class="secondary" id="clear">စာများဖျက်ရန်</button></div>
+<div class="small" id="modelStatus">AI မစတင်ရသေးပါ။ ပထမဆုံးအသုံးပြုချိန် Model download လုပ်ပါမယ်။</div>
+<div id="chat" aria-live="polite"><div class="bubble bot">မင်္ဂလာပါ။ Master job မှ ကြိုဆိုပါတယ်။ AI စတင်ပြီး မေးခွန်းမေးနိုင်ပါတယ်။</div></div>
+<div class="composer"><textarea id="prompt" rows="2" placeholder="မေးချင်တာ ရေးပါ…"></textarea><button id="send">ပို့ရန်</button></div>
+<div class="tts"><label>ဖတ်ပြမည့်အသံ <select id="voice"><option value="">Default voice</option></select></label><button class="secondary" id="speak">နောက်ဆုံးအဖြေ ဖတ်ပြရန်</button></div>
+</section>
+<section class="panel info"><h2>အသုံးပြုရန်</h2><ol><li>AI စတင်ရန်ကိုနှိပ်ပါ။</li><li>WebGPU support ရှိပါက model download လုပ်ပြီး စတင်ပါမည်။</li><li>Model ရရှိပြီးနောက် မေးခွန်းများမေးနိုင်ပါသည်။</li><li>ဖတ်ပြရန်အသံသည် Browser/ဖုန်းတွင် ထည့်သွင်းထားသော TTS voice များကိုသာ သုံးပါသည်။</li></ol><p>မှတ်ချက် — ပထမဆုံး Model download လုပ်ရန် Internet လိုသည်။ Model ကို browser storage ထဲသိမ်းထားနိုင်မှုသည် browser ပေါ်မူတည်သည်။</p></section>
+</main><footer>Master job · Local AI demo · No account required</footer>
+<script src="app.js" type="module"></script>
+</body></html>

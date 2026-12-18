@@ -1,0 +1,23 @@
+Android App တည်ဆောက်နည်း
+========================
+လိုအပ်ချက်
+- Android Studio (တည်ငြိမ်သော လက်ရှိဗားရှင်း)
+- Android SDK Platform 35
+- Android NDK 27.0.12077973
+- CMake 3.22.1+
+- Build ပထမအကြိမ်တွင် Internet (llama.cpp source download အတွက်)
+
+အဆင့်များ
+1. ZIP ကို Extract လုပ်ပါ။
+2. Android Studio > Open > android folder ကိုရွေးပါ။
+3. SDK Manager မှ NDK 27.0.12077973 နှင့် CMake 3.22.1 ကို install လုပ်ပါ။
+4. Gradle Sync ပြီးစီးပါစေ။
+5. Build > Build Bundle(s) / APK(s) > Build APK(s)။
+6. app/build/outputs/apk/debug/app-debug.apk ကို install လုပ်ပါ။
+7. GGUF model ဖိုင်ကို App ထဲက file picker ဖြင့်ရွေးပါ။
+
+မှတ်ချက်
+- Model အတွက် Q4 quantization ပါသော 0.5B–1.5B class ကို အရင်စမ်းသပ်ပါ။ 8GB RAM ဖုန်းမှာ Android နဲ့ အခြား app များလည်း RAM သုံးနေပါတယ်။
+- Model တစ်ခုချင်းစီ၏ license ကိုစစ်ပါ။
+- Burmese အဖြေထုတ်နိုင်မှုသည် ရွေးထားသော model ပေါ်မူတည်သည်။
+- App က Model file ကို app-private storage ထဲ copy လုပ်ပြီး llama.cpp နဲ့ local inference လုပ်ပါတယ်။
